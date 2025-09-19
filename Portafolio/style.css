@@ -1,0 +1,15 @@
+/* 
+CSS es el lenguaje de estilos para mis paginas web, en este caso lo utilizaremos para darle colores,
+tamanos de letra, tipos de letra, entre otras cosas a mi html. Uso las etiquetas definidas en mi html para 
+cambiar las propiedades de estos elementos. Es importante estilizar, porque asi le damos una identidad a los sitios web
+La estilizacion antes era con html, hasta html 3.2, y ahora podemos hacerlo en un archivo separado
+*/
+body { /* Como el body incluye todo, haremos cambios en todo el documento, como el fondo*/
+    background-color: #000000;
+    color: #FFFFFF;/*Las letras son negras tambien, asi que lo que haremos es cambiar el nombre de las letras*/
+}
+/*Aparte de strong, puedo usar span, con diferencia de que span no define automaticamente negritas y strong si*/
+strong { /*Pero y si no quiero que todas las strong sean azules? Para esto uso: CLASES*/
+    color: #22D4FD;
+}
+/*Color Hunt, Adobe Color, Coolors, Color Tool son algunas de las herramientas para colores*/
