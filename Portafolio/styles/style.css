@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/*Con las variables css me aprovecho de la reutilizacion, para no hacer codigo repetido en elementos que se que repetire mucho*/
+:root {
+    --primary-color: #F9F5F0;
+    --secondary-color: #344f1f;
+    --terciary-color: #F4991A;
+    --hover-color: #F2EAD3;
+    
+    --font-mont: "Montserrat", sans-serif;
+    --font-krona: "Krona One", sans-serif;
+}
+
+
+* { 
+    padding: 0;
+    margin: 0;
+} /*Este * significa cambio universal para todos los navegadores, es importante resetear el css porque asi eliminados cualquier estilo por defecto de cada navegador, y siempre es asi: margin y padding a 0*/
+
+header {
+    padding: 2% 0% 0% 15%;
+    
+}
+
+.header__menu {
+    display: flex;
+    gap: 80px;
+}
+
+.header__menu__link {
+    font-family: var(--font-mont);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--terciary-color);
+    text-decoration: none;
+
+}
+/* 
+CSS es el lenguaje de estilos para mis paginas web, en este caso lo utilizaremos para darle colores,
+tamanos de letra, tipos de letra, entre otras cosas a mi html. Uso las etiquetas definidas en mi html para 
+cambiar las propiedades de estos elementos. Es importante estilizar, porque asi le damos una identidad a los sitios web
+La estilizacion antes era con html, hasta html 3.2, y ahora podemos hacerlo en un archivo separado
+*/
+body { /* Como el body incluye todo, haremos cambios en todo el documento, como el fondo*/
+    background-color: var(--primary-color);
+    color: var(--secondary-color);/*Las letras son negras tambien, asi que lo que haremos es cambiar el nombre de las letras*/
+    /* height: 100vh; Para que el body use toda la pantalla, esto significa viewport height o sea que tomara la altura de toda la pantalla*/
+    box-sizing: border-box; /*Que el contenido se vaya hacia abajo del padre body, peor dentro, NO QUE SE SALGA POR LOS BORDES*/
+}
+/*Aparte de strong, puedo usar span, con diferencia de que span no define automaticamente negritas y strong si*/
+/*strong { Pero y si no quiero que todas las strong sean azules? Para esto uso: CLASES
+    color: #22D4FD;
+}*/
+
+.special-title {
+    color: var(--terciary-color);
+} /*el punto es para decir que esto es una clase*/
+/*Color Hunt, Adobe Color, Coolors, Color Tool son algunas de las herramientas para colores*/
+
+.presentation {
+    display: flex; /*Esto significa que creara un comportaminento de alineamiento, y podemos configurar si lo queremos en row, column, etc, si lo queremos alineado centrado, identado, estirado, baselineado, entre muchos mas*/
+    align-items: center; /*Alineamos todo hacia el centro del objeto mas grande*/
+    margin: 6% 15%; /*le damos un margen all contenido, o en este caso vertical y horizontal diferntes*/
+    justify-content: space-between; /*Se encarga de formatear la posicion y justificar espacio entre elementos*/
+}
+
+.presentation__content {
+    width: 615px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /*Especifica el tama;o de las filas y las columnas en dise;os de cuadricula, flex o elementos juntos*/
+}
+
+.presentation__content__title {
+    font-size: 36px;
+    font-family: var(--font-krona);
+    
+}
+
+.presentation__content__text {
+    font-size: 24px;
+    font-family: var(--font-mont);
+
+}
+
+.presentation__links {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentation__links__link {
+    color:var(--secondary-color);
+    width: 378px;
+    border: 2px solid var(--terciary-color); /*Tipo de borde es solid despues del tamano y despues color, hay tipos solid, dotted, dashed, etc*/
+    text-align: center;
+    padding: 21.5px 0px ; /*vertical, horizontal, izquierdo, derecho*/
+    border-radius: 8px;
+    font-family: var(--font-mont);
+    font-weight: 600;
+    font-size: 24px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.presentation__links__subtitle {
+    font-family: var(--font-krona);
+    font-size: 24px;
+    font-weight: 400;
+
+}
+
+.presentation__links__link:hover {
+    background-color: var(--hover-color);
+}
+
+.footer {
+    background-color: var(--terciary-color);
+    padding: 24px;
+    color:var(--primary-color);
+    text-align: center;
+    font-family: var(--font-mont);
+    font-size: 24px;
+    font-weight: 400;
+}
