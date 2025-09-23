@@ -28,7 +28,7 @@ header {
 
 .header__menu__link {
     font-family: var(--font-mont);
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 600;
     color: var(--terciary-color);
     text-decoration: none;
@@ -61,23 +61,24 @@ body { /* Como el body incluye todo, haremos cambios en todo el documento, como 
     align-items: center; /*Alineamos todo hacia el centro del objeto mas grande*/
     margin: 6% 15%; /*le damos un margen all contenido, o en este caso vertical y horizontal diferntes*/
     justify-content: space-between; /*Se encarga de formatear la posicion y justificar espacio entre elementos*/
+    gap: 82px;
 }
 
 .presentation__content {
-    width: 615px;
+    width: 50%;
     display: flex;
     flex-direction: column;
     gap: 40px; /*Especifica el tama;o de las filas y las columnas en dise;os de cuadricula, flex o elementos juntos*/
 }
 
 .presentation__content__title {
-    font-size: 36px;
+    font-size: 2.25rem;
     font-family: var(--font-krona);
     
 }
 
 .presentation__content__text {
-    font-size: 24px;
+    font-size: 1.5rem;
     font-family: var(--font-mont);
 
 }
@@ -92,14 +93,14 @@ body { /* Como el body incluye todo, haremos cambios en todo el documento, como 
 
 .presentation__links__link {
     color:var(--secondary-color);
-    width: 378px;
+    width: 50%;
     border: 2px solid var(--terciary-color); /*Tipo de borde es solid despues del tamano y despues color, hay tipos solid, dotted, dashed, etc*/
     text-align: center;
     padding: 21.5px 0px ; /*vertical, horizontal, izquierdo, derecho*/
     border-radius: 8px;
     font-family: var(--font-mont);
     font-weight: 600;
-    font-size: 24px;
+    font-size: 1.5rem;
     text-decoration: none;
     display: flex;
     justify-content: center;
@@ -108,7 +109,7 @@ body { /* Como el body incluye todo, haremos cambios en todo el documento, como 
 
 .presentation__links__subtitle {
     font-family: var(--font-krona);
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 400;
 
 }
@@ -117,12 +118,33 @@ body { /* Como el body incluye todo, haremos cambios en todo el documento, como 
     background-color: var(--hover-color);
 }
 
+.presentation__img {
+    width: 50%;
+}
 .footer {
     background-color: var(--terciary-color);
-    padding: 24px;
+    padding: 1.5rem;
     color:var(--primary-color);
     text-align: center;
     font-family: var(--font-mont);
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 400;
+}
+
+@media (max-width: 1200px) { /*maximo tama;o permitido que bajara la pantalla, hasta que haya cambios en el orden*/
+    header {
+        padding: 10%;
+    }
+    .header__menu {
+        justify-content: center;
+    }
+    .presentation {
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .presentation__content {
+        width: auto;
+    }
+
 }
