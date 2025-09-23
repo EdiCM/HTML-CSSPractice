@@ -8,16 +8,18 @@
 </head>
 <body> <!-- Hay 3 partes principales: header, main y footer, aqui organizaremos todos los contenidos de mi figma-->
     <header> </header> 
-    <main> 
-        <h1>Eleve tu negocio digital a otro nivel 
-            <strong>con un Front-end de calidad!</strong>
-        </h1> <!-- Aqui "strong" sirve para marcar que hay algo diferente ahi en mi titulo -->
-        <p> ¡Hola! <strong>Soy Ana García </strong>, desarrolladora Front-end con especialización en React,
-             HTML y CSS. Ayudo a pequeños negocios y diseñadores a llevar a cabo buenas ideas. 
-             ¿Hablamos?
-        </p> <!-- Aqui inserte mi parrafo de texto -->
-        <a href="https://www.instagram.com/"> Instagram </a>
-        <a href="https://github.com/EdiCM"> Github </a>
+    <main class="presentation"> <!--En este caso main es como mi elemento padre, entonces le dare una clase para hacerlo todo como un contenedor y que la informacion dentro se vea como si estuviera en una caja, y no esparcida por todos los lados de la pagina-->
+        <section class="presentation__content">
+            <h1 class="presentation__content__title">Eleve tu negocio digital a otro nivel 
+                <strong class="special-title">con un Front-end de calidad!</strong>
+            </h1> <!-- Aqui "strong" sirve para marcar que hay algo diferente ahi en mi titulo -->
+            <p> ¡Hola! Soy Ana García, desarrolladora Front-end con especialización en React,
+                HTML y CSS. Ayudo a pequeños negocios y diseñadores a llevar a cabo buenas ideas. 
+                ¿Hablamos?
+            </p> <!-- Aqui inserte mi parrafo de texto -->
+            <a href="https://www.instagram.com/"> Instagram </a>
+            <a href="https://github.com/EdiCM"> Github </a>
+        </section>
         <!-- Aqui hay un ancla, no son botones porque no hay logica, solo me van a redireccionar y para eso
          uso mi etiqueta "a", y el "href" es para darme el camino que seguira mi usuario, para la redireccion
          es como parecido a src, a es para enlaces nada mas y button es para acciones -->
